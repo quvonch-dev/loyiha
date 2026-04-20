@@ -1,0 +1,75 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  background-image: url("velosped.jpg");
+  background-color: orange;
+  background-repeat: no-repeat;
+}
+
+.flex{
+  display: flex;
+  justify-content: center;
+}
+
+.logo{
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+  color: white;
+  font-size: 70px;
+  margin: 240px 0;
+}
+
+a{
+  color: black;
+}
+.card_1{
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+  width: 300px;
+  height: 400px;
+  background-color: white;
+  padding: 80px 30px;
+  margin: 30px 20px;
+  text-shadow: px;
+}
+
+.card_2{
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+  width: 300px;
+  height: 400px;
+  background-color: white;
+  padding: 80px 30px;
+  margin: 30px 20px;
+}
+
+.card_3{
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+  width: 300px;
+  height: 400px;
+  background-color: white;
+  padding: 80px 30px;
+  margin: 30px 20px;
+}
+
+.from{
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  margin: 50px 0px;
+}
+
+ .from a{
+  color: white;
+}
+
